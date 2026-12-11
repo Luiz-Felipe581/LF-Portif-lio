@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de desenvolvimento web — projetos, tecnologias e contato.">
+  <meta name="theme-color" content="#101014">
+  <title>Luiz Felipe | Desenvolvedor Web</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Luiz Felipe | Desenvolvedor Web">
+  <meta property="og:description" content="Portfólio de desenvolvimento web — projetos, tecnologias e contato.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23925cff'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3ELF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="background-glow background-glow-one" aria-hidden="true"></div>
+  <div class="background-glow background-glow-two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Navegação principal">
+      <a class="wordmark" href="#inicio" aria-label="Voltar ao início">Luiz<span>Felipe.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#habilidades" class="nav-link">Habilidades</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <button class="theme-toggle" type="button" aria-label="Ativar tema claro" title="Alternar tema">
+          <span class="theme-icon" aria-hidden="true">☼</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-content reveal">
+        <span class="eyebrow"><span class="status-dot"></span> DISPONÍVEL PARA APRENDER E CRIAR</span>
+        <p class="hero-kicker">Olá, eu sou</p>
+        <h1>Luiz Felipe<span class="purple-dot">.</span></h1>
+        <h2>Desenvolvedor web <span class="gradient-text" id="typewriter">em formação</span><span class="typing-cursor">|</span></h2>
+        <p class="hero-description">
+          Transformo ideias em experiências digitais funcionais, modernas e intuitivas.
+          Este é o espaço onde compartilho minha evolução, meus projetos e tudo que estou construindo.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#contato">Falar comigo</a>
+        </div>
+        <div class="hero-meta">
+          <span><span class="meta-line"></span> Desenvolvimento web</span>
+          <span>Aprendizado contínuo</span>
+        </div>
+      </div>
+      <a class="scroll-indicator" href="#projetos" aria-label="Rolar até os projetos">
+        <span class="scroll-mouse"></span><span>ROLE PARA DESCOBRIR</span>
+      </a>
+      <div class="hero-decoration" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orbit-core">{"< />"}</div>
+        <span class="orbit-tag tag-one">HTML</span><span class="orbit-tag tag-two">CSS</span>
+        <span class="orbit-tag tag-three">JS</span>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projetos">
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow">MEU TRABALHO</span>
+          <h2>Projetos em <span class="gradient-text">destaque.</span></h2>
+        </div>
+        <p>Algumas ideias e experiências que fazem parte da minha jornada no desenvolvimento.</p>
+      </div>
+
+      <div class="projects-grid projects-real">
+        <article class="project-card reveal">
+          <a class="project-visual goias-visual" href="https://api-nossogoi-s-1.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Goiás por Dentro em nova aba">
+            <div class="browser-bar"><span></span><span></span><span></span><div>api-nossogoi-s-1.onrender.com</div></div>
+            <img class="project-shot" src="images/goias-por-dentro.webp" alt="Prévia do site Goiás por Dentro" width="1400" height="656" loading="lazy" decoding="async" onerror="this.remove()">
+            <div class="goias-art">
+              <span class="goias-kicker">EXPLORE O ESTADO</span>
+              <strong>Goiás<br><b>por Dentro</b></strong>
+              <span class="goias-subtitle">CIÊNCIA · CULTURA · TECNOLOGIA</span>
+              <div class="goias-map"><i>✦</i><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
+            </div>
+            <span class="visual-label">01 / EXPERIÊNCIA INTERATIVA</span>
+          </a>
+          <div class="project-info">
+            <div class="project-topline"><span class="project-type">Plataforma interativa</span><span class="project-number">01</span></div>
+            <h3>Goiás por Dentro</h3>
+            <p>Uma experiência para descobrir curiosidades e conteúdos sobre Goiás, explorando temas de Ciência, Cultura e Tecnologia em uma proposta interativa com mapa.</p>
+            <div class="tag-list"><span>Web</span><span>Mapa interativo</span><span>Conteúdo dinâmico</span></div>
+            <div class="project-links"><a href="https://api-nossogoi-s-1.onrender.com/" target="_blank" rel="noopener noreferrer">Ver site ao vivo ↗</a><span class="project-status">Publicado</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <a class="project-visual alia-visual" href="https://alia-farma.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Abrir Aliá Farma em nova aba">
+            <div class="browser-bar"><span></span><span></span><span></span><div>alia-farma.onrender.com</div></div>
+            <img class="project-shot" src="images/alia-farma.webp" alt="Prévia do site Aliá Farma" width="1400" height="656" loading="lazy" decoding="async" onerror="this.remove()">
+            <div class="alia-art">
+              <div class="alia-brand"><span class="alia-cross">+</span> aliá<span>farma</span></div>
+              <strong>Cuidado e<br><b>bem-estar.</b></strong>
+              <span class="alia-caption">SUA SAÚDE EM PRIMEIRO LUGAR</span>
+              <div class="alia-products"><i>✚</i><i>♡</i><i>✚</i></div>
+            </div>
+            <span class="visual-label">02 / E-COMMERCE</span>
+          </a>
+          <div class="project-info">
+            <div class="project-topline"><span class="project-type">Loja virtual</span><span class="project-number">02</span></div>
+            <h3>Aliá Farma</h3>
+            <p>Uma experiência de farmácia online com catálogo de produtos, carrinho de compras, área de conta, consulta de entrega por CEP e fluxo demonstrativo de pedido.</p>
+            <div class="tag-list"><span>E-commerce</span><span>Carrinho</span><span>Entrega por CEP</span></div>
+            <div class="project-links"><a href="https://alia-farma.onrender.com" target="_blank" rel="noopener noreferrer">Ver site ao vivo ↗</a><span class="project-status">Publicado</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="habilidades">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">FERRAMENTAS & TECNOLOGIAS</span><h2>Construindo minha <span class="gradient-text">base.</span></h2></div>
+        <p>Tecnologias que estudo e utilizo para transformar conceitos em projetos reais.</p>
+      </div>
+      <div class="skills-panel reveal">
+        <div class="skill-item"><span class="skill-icon html-icon">5</span><div><b>HTML5</b><small>Estrutura</small></div></div>
+        <div class="skill-item"><span class="skill-icon css-icon">✳</span><div><b>CSS3</b><small>Estilização</small></div></div>
+        <div class="skill-item"><span class="skill-icon js-icon">JS</span><div><b>JavaScript</b><small>Interatividade</small></div></div>
+        <div class="skill-item"><span class="skill-icon python-icon">Py</span><div><b>Python</b><small>Lógica e programação</small></div></div>
+        <div class="skill-item"><span class="skill-icon git-icon">⌘</span><div><b>Git & GitHub</b><small>Versionamento</small></div></div>
+        <div class="skill-item"><span class="skill-icon cloud-icon">☁</span><div><b>Computação em nuvem</b><small>Em aprendizado</small></div></div>
+      </div>
+      <p class="skills-note reveal"><span>✦</span> Sempre aprendendo, praticando e evoluindo. Esta lista representa minha jornada atual de estudos.</p>
+    </section>
+
+    <section class="section about-section" id="sobre">
+      <div class="about-visual reveal">
+        <div class="about-orb"><span>DEV<span class="purple-dot">.</span></span></div>
+        <div class="about-sticker">CRIATIVIDADE<br>+ CÓDIGO</div>
+      </div>
+      <div class="about-copy reveal">
+        <span class="eyebrow">UM POUCO SOBRE MIM</span>
+        <h2>Curiosidade que vira <span class="gradient-text">código.</span></h2>
+        <p>Sou estudante de desenvolvimento web e tenho interesse em tecnologia e criação, sempre criando algo novo!</p>
+        <p>Gosto de entender como as coisas funcionam, experimentar novas ferramentas e transformar o que aprendo em projetos práticos. Meu objetivo é continuar evoluindo e construir experiências cada vez melhores.</p>
+        <div class="about-highlights">
+          <div><b>01</b><span>Aprender na prática</span></div>
+          <div><b>02</b><span>Resolver problemas</span></div>
+          <div><b>03</b><span>Evoluir sempre</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="contact-card reveal">
+        <span class="eyebrow">VAMOS CONVERSAR?</span>
+        <h2>Tem uma ideia?<br><span class="gradient-text">Vamos construir.</span></h2>
+        <p>Estou aberto a trocar experiências, conversar sobre tecnologia e conhecer novas oportunidades de aprendizado.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:luizfelipecandido46@gmail.com">Enviar e-mail ↗</a>
+          <a class="button button-ghost" href="https://github.com/Luiz-Felipe581" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="button button-ghost" href="https://www.linkedin.com/in/luiz-felipe-candido-pereira-47a81b2a8/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+        <div class="contact-decoration" aria-hidden="true">✳</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="#inicio">L<span>F.</span></a>
+    <p>Feito com intenção, criatividade e código.</p>
+    <span>© <span id="year"></span> Luiz Felipe. Todos os direitos reservados.</span>
+  </footer>
+</body>
+</html>
